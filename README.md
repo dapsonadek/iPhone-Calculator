@@ -1,0 +1,1 @@
+A basic calculator similar to the one on any modern iPhone

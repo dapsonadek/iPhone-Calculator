@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id = "container">
+        <input id = "display" readonly>
+        <div id = "buttons"> 
+            <button onclick="clearDisplay()" class="greyBtns"> AC </button>
+            <button onclick="makeDisplay('-')" class="greyBtns"> +/- </button>
+            <button onclick="makeDisplay('%')" class="greyBtns"> % </button>
+            <button onclick="makeDisplay('/')" class="orangeBtns"> / </button>
+            <button onclick="makeDisplay('7')"> 7 </button>
+            <button onclick="makeDisplay('8')"> 8 </button>
+            <button onclick="makeDisplay('9')"> 9 </button>
+            <button onclick="makeDisplay('*')" class="orangeBtns"> x </button>
+            <button onclick="makeDisplay('4')"> 4 </button>
+            <button onclick="makeDisplay('5')"> 5 </button>
+            <button onclick="makeDisplay('6')"> 6 </button>
+            <button onclick="makeDisplay('-')" class="orangeBtns"> - </button>
+            <button onclick="makeDisplay('1')"> 1 </button>
+            <button onclick="makeDisplay('2')"> 2 </button>
+            <button onclick="makeDisplay('3')"> 3 </button>
+            <button onclick="makeDisplay('+')" class="orangeBtns"> + </button>
+            <button class="greyBtns"> M </button>
+            <button onclick="makeDisplay('0')"> 0 </button>
+            <button onclick="makeDisplay('.')"> . </button>
+            <button onclick="calculate()" class="orangeBtns"> = </button>
+        </div>
+    </div>
+    <script src = "calculator.js"></script>    
+</body>
+</html>
